@@ -1,7 +1,12 @@
 ---
 layout: page
-title: Contact
+title: Contacto
 permalink: /contact
 ---
 
-If you are having any problems, any questions or suggestions, feel free to [tweet at me](https://twitter.com/intent/tweet?text=%40paululele), or [file a GitHub issue](https://github.com/lenpaul/lagrange/issues/new)
+¿Quieres apuntarte al club o tienes alguna pregunta? Escríbenos:
+
+- **Correo:** [hmoran039@gmail.com](mailto:hmoran039@gmail.com)
+- **GitHub:** [hectormoran11](https://github.com/hectormoran11)
+- **Pabellón Norte:** entrenamientos de la base
+- **Pabellón Central:** equipos senior

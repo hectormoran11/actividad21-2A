@@ -1,19 +1,28 @@
 ---
 layout: page
-title: Welcome to Lagrange!
+title: Acerca del club
 permalink: /about
 ---
 
-Lagrange is a minimalist Jekyll theme. The purpose of this theme is to provide a simple, clean, content-focused blogging platform for your personal site or blog. Below you can find everything you need to get started.
+El **Club Baloncesto Bahía** nace para acercar el baloncesto a todas las edades. Somos un club de barrio que entiende el deporte como una escuela de valores: *esfuerzo, respeto y trabajo en equipo*.
 
-### Getting Started
+### Quién escribe este blog
 
-[Getting Started]({{ site.baseurl }}{% post_url 2015-10-10-getting-started %}): getting started with installing Lagrange, whether you are completely new to using Jekyll, or simply just migrating to a new Jekyll theme.
+Soy **Héctor Morán**, vivo en Torrelavega y llevo años ligado al baloncesto.
 
-### Example Content
+### Mis aficiones
 
-[Text and Formatting]({{ site.baseurl }}{% post_url 2014-01-01-text-formatting-examples %})
+- Jugar al baloncesto los fines de semana
+- Ver partidos de la NBA y de la ACB
 
-### Questions?
+### Qué encontrarás aquí
 
-This theme is completely free and open source software. You may use it however you want, as it is distributed under the [MIT License](http://choosealicense.com/licenses/mit/). If you are having any problems, any questions or suggestions, feel free to [tweet at me](https://twitter.com/intent/tweet?text=My%question%about%Lagrange%is:%&amp;via=paululele), or [file a GitHub issue](https://github.com/lenpaul/lagrange/issues/new).
+- Crónicas de los partidos
+- Información de los [equipos]({{ site.baseurl }}/equipos.html)
+- Eventos del club, como el torneo de Navidad
+
+> El talento gana partidos, pero el trabajo en equipo gana campeonatos.
+
+![Cancha de baloncesto]({{ site.baseurl }}/assets/img/cancha.jpg)
+
+Puedes escribirme a [hmoran039@gmail.com](mailto:hmoran039@gmail.com).

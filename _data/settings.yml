@@ -10,6 +10,7 @@ menu:
 - {name: 'Acerca de', url: 'about.html'}
 - {name: 'Noticias',  url: 'writing.html'}
 - {name: 'Contacto',  url: 'contact.html'}
+- {name: 'Equipos',  url: 'equipos.html'}
 
 # Iconos de Font Awesome
 social:

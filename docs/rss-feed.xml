@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Club Baloncesto Bahía</title>
+		<description>Blog oficial del Club Baloncesto Bahía: noticias, crónicas de partidos y actividades</description>
+		<link>https://hectormoran11.github.io/actividad21-2A</link>
+		<atom:link href="https://hectormoran11.github.io/actividad21-2A/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Torneo de Navidad del club</title>
+				
+					<dc:creator>Héctor Morán</dc:creator>
+				
+				
+					<description>&lt;p&gt;El &lt;strong&gt;22 de diciembre&lt;/strong&gt; celebramos nuestro torneo anual abierto a &lt;em&gt;socios y familias&lt;/em&gt;.&lt;/p&gt;
+</description>
+				
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+				<link>https://hectormoran11.github.io/torneo-de-navidad</link>
+				<guid isPermaLink="true">https://hectormoran11.github.io/torneo-de-navidad</guid>
+			</item>
+		
+			<item>
+				<title>Así es un entrenamiento del Mini</title>
+				
+					<dc:creator>Héctor Morán</dc:creator>
+				
+				
+					<description>&lt;p&gt;Los entrenamientos del equipo &lt;strong&gt;Mini&lt;/strong&gt; duran 90 minutos y combinan juego y técnica.&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0100</pubDate>
+				<link>https://hectormoran11.github.io/rutina-de-entrenamiento</link>
+				<guid isPermaLink="true">https://hectormoran11.github.io/rutina-de-entrenamiento</guid>
+			</item>
+		
+			<item>
+				<title>Victoria del Infantil en casa</title>
+				
+					<dc:creator>Héctor Morán</dc:creator>
+				
+				
+					<description>&lt;p&gt;El pasado sábado el &lt;strong&gt;Infantil&lt;/strong&gt; del club ganó por &lt;strong&gt;58 a 49&lt;/strong&gt; en el Pabellón Norte. Fue un partido &lt;em&gt;muy disputado&lt;/em&gt; hasta el último cuarto.&lt;/p&gt;
+</description>
+				
+				<pubDate>Fri, 20 Nov 2026 00:00:00 +0100</pubDate>
+				<link>https://hectormoran11.github.io/cronica-victoria-infantil</link>
+				<guid isPermaLink="true">https://hectormoran11.github.io/cronica-victoria-infantil</guid>
+			</item>
+		
+	</channel>
+</rss>

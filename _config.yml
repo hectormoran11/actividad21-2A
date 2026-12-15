@@ -31,3 +31,9 @@ author:              'Héctor Morán'
 
 url: "https://hectormoran11.github.io"
 baseurl: "/actividad21-2A"
+
+exclude:
+  - docs
+  - vendor
+  - Gemfile
+  - Gemfile.lock
