@@ -1,0 +1,3 @@
+# Configuración para AWS Amplify: el sitio está en la raíz del dominio
+baseurl: ""
+url: ""
