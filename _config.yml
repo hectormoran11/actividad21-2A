@@ -19,11 +19,15 @@ highlighter:         rouge
 permalink:           /:title
 plugins:             [jekyll-paginate, jekyll-sitemap, jekyll-feed, jekyll-seo-tag]
 
-# Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
-title:		           'Lagrange'
-description:	       'a minimalist Jekyll theme'
-author:              'Paul Le'
+# Customise atom feed settings (this is where Jekyll-Feed gets configuration information
+
+title:                     'Club Baloncesto Bahía'
+description:           'Blog oficial del Club Baloncesto Bahía: noticias, crónicas de partidos y actividades'
+author:              'Héctor Morán'
 
 # RSS 2.0 can be used instead of Atom by uncommenting following two lines
 #feed:
 #  path: rss-feed.xml
+
+url: "https://hectormoran11.github.io"
+baseurl: "/actividad21-2A"
